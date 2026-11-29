@@ -85,6 +85,7 @@ Working for yourself is hard enough. This list collects the genuinely useful —
 
 - [FreeAgent](https://www.freeagent.com) - UK-focused, MTD-ready.
 - [Keeper Tax](https://www.keepertax.com) - Auto-categorize expenses for taxes.
+- [PayCalcUSA](https://paycalcusa.com) — Free paycheck calculator for all 50 US states; see take-home pay after tax, plus salary-to-hourly and overtime converters.
 - [QuickBooks Self-Employed](https://quickbooks.intuit.com/self-employed) - US-focused, integrates with TurboTax.
 - [Xero](https://www.xero.com) - Strong international support and bank feeds.
 
