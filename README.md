@@ -46,6 +46,7 @@ Working for yourself is hard enough. This list collects the genuinely useful —
 - [FreshBooks](https://www.freshbooks.com) - Cloud accounting with strong invoicing.
 - [Invoice Ninja](https://www.invoiceninja.com) - Open-source invoicing platform.
 - [Wave](https://www.waveapps.com) - Free invoicing and accounting.
+- [Doc Tool Shed](https://doctoolshed.com/invoice/) - Create an itemized invoice and download a PDF for the client and an editable Word copy.
 
 ### Payment Processing
 
