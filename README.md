@@ -49,6 +49,7 @@ Working for yourself is hard enough. This list collects the genuinely useful —
 
 ### Payment Processing
 
+- [CinchDollars Payout Fee Calculator](https://www.cinchdollars.com/paypal-payoneer-stripe-fee-calculator) - Free zero-login comparator for PayPal, Payoneer, and Stripe processing fees plus cross-border FX spreads.
 - [Mollie](https://www.mollie.com) - European payment methods (iDEAL, SEPA, Bancontact).
 - [Payoneer](https://www.payoneer.com) - Cross-border payouts and marketplace integrations.
 - [Stripe](https://stripe.com) - Card payments, recurring billing, global coverage.
