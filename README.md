@@ -44,6 +44,7 @@ Working for yourself is hard enough. This list collects the genuinely useful —
 - [Docz.me](https://docz.me) - All-in-one for freelancers: contracts, invoices, time tracking, and auto-chase.
 - [Bonsai](https://www.hellobonsai.com) - Contracts, invoices, and proposals in one app.
 - [FreshBooks](https://www.freshbooks.com) - Cloud accounting with strong invoicing.
+- [Freelancer Finance Lookup](https://kitorz.github.io/freelancer-invoice-tools/) - Free invoice and finance calculators for freelancers.
 - [Invoice Ninja](https://www.invoiceninja.com) - Open-source invoicing platform.
 - [Wave](https://www.waveapps.com) - Free invoicing and accounting.
 
