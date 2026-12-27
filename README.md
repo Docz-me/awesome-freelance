@@ -100,6 +100,7 @@ Working for yourself is hard enough. This list collects the genuinely useful —
 
 - [Codementor](https://www.codementor.io) - Developer-focused, mentorship and freelance gigs.
 - [Contra](https://contra.co) - Commission-free freelance platform.
+- [Freelance Club](https://fwork.club) - Freelance marketplace with on-chain USDT escrow; payment is held until the client approves delivered work.
 - [Toptal](https://www.toptal.com) - Top-3% screened freelancers, premium rates.
 - [Upwork](https://www.upwork.com) - Largest general marketplace.
 
